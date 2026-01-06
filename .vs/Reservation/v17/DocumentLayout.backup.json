@@ -3,12 +3,76 @@
   "WorkspaceRootPath": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\views\\coupon\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\views\\coupon\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\views\\coupon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\views\\coupon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\controllers\\couponcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\viewmodel\\coupon\\couponvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\viewmodel\\coupon\\couponvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\views\\city\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\views\\city\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\viewmodel\\city\\cityvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\viewmodel\\city\\cityvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\views\\reservation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\views\\reservation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\viewmodel\\reservationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\viewmodel\\reservationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,16 +83,8 @@
       "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\views\\reservation\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\views\\reservation\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\viewmodel\\reservationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\viewmodel\\reservationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,24 +95,12 @@
       "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Migrations\\20260105055332_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Reservation\\Migrations\\20260105055332_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|solutionrelative:reservation\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{86B117C7-2034-421A-AD8E-CA5621C3D89C}|Reservation\\Reservation.csproj|c:\\users\\student\\desktop\\carrrrr\\reservation\\reservation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -82,8 +126,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\Coupon\\Create.cshtml",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Views\\Coupon\\Create.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\Coupon\\Create.cshtml",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Views\\Coupon\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T05:23:14.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Coupon.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Coupon.cs",
+              "RelativeDocumentMoniker": "Reservation\\Models\\Coupon.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Coupon.cs",
+              "RelativeToolTip": "Reservation\\Models\\Coupon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:45:57.808Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
@@ -98,7 +168,123 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CouponVm.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ViewModel\\Coupon\\CouponVm.cs",
+              "RelativeDocumentMoniker": "Reservation\\ViewModel\\Coupon\\CouponVm.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ViewModel\\Coupon\\CouponVm.cs",
+              "RelativeToolTip": "Reservation\\ViewModel\\Coupon\\CouponVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:15:34.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\Coupon\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Views\\Coupon\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\Coupon\\Index.cshtml",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Views\\Coupon\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T05:14:07.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "CouponController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Controllers\\CouponController.cs",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Controllers\\CouponController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Controllers\\CouponController.cs",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Controllers\\CouponController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwBsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:13:58.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CityVm.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ViewModel\\City\\CityVm.cs",
+              "RelativeDocumentMoniker": "Reservation\\ViewModel\\City\\CityVm.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ViewModel\\City\\CityVm.cs",
+              "RelativeToolTip": "Reservation\\ViewModel\\City\\CityVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:10:44.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\City.cs",
+              "RelativeDocumentMoniker": "Reservation\\Models\\City.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\City.cs",
+              "RelativeToolTip": "Reservation\\Models\\City.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:44:53.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:43:34.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CityController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Controllers\\CityController.cs",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Controllers\\CityController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Controllers\\CityController.cs",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Controllers\\CityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:43:23.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "Reservation\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Reservation.cs",
+              "RelativeToolTip": "Reservation\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:47:06.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T05:02:23.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "ScaffoldingReadMe.txt",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ScaffoldingReadMe.txt",
               "RelativeDocumentMoniker": "Reservation\\ScaffoldingReadMe.txt",
@@ -111,6 +297,97 @@
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:53:20.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReservationVm.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ViewModel\\ReservationVm.cs",
+              "RelativeDocumentMoniker": "Reservation\\ViewModel\\ReservationVm.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ViewModel\\ReservationVm.cs",
+              "RelativeToolTip": "Reservation\\ViewModel\\ReservationVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:59:18.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Reservation\\Models\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Reservation\\Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:43:54.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAAAEwBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:49:27.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "Reservation\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "Reservation\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:32:25.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\Reservation\\Index.cshtml",
+              "RelativeDocumentMoniker": "Reservation\\Views\\Reservation\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\Reservation\\Index.cshtml",
+              "RelativeToolTip": "Reservation\\Views\\Reservation\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T05:32:43.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Reservation\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Reservation\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T04:52:55.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "Success.cshtml",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\Reservation\\Success.cshtml",
               "RelativeDocumentMoniker": "Reservation\\Views\\Reservation\\Success.cshtml",
@@ -122,69 +399,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Reservation.cs",
-              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Reservation.cs",
-              "RelativeDocumentMoniker": "Reservation\\Models\\Reservation.cs",
-              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Reservation.cs",
-              "RelativeToolTip": "Reservation\\Models\\Reservation.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T05:47:06.898Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Coupon.cs",
-              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Coupon.cs",
-              "RelativeDocumentMoniker": "Reservation\\Models\\Coupon.cs",
-              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Coupon.cs",
-              "RelativeToolTip": "Reservation\\Models\\Coupon.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T05:45:57.808Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "City.cs",
-              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\City.cs",
-              "RelativeDocumentMoniker": "Reservation\\Models\\City.cs",
-              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\City.cs",
-              "RelativeToolTip": "Reservation\\Models\\City.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T05:44:53.415Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\Reservation\\Index.cshtml",
-              "RelativeDocumentMoniker": "Reservation\\Views\\Reservation\\Index.cshtml",
-              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\Reservation\\Index.cshtml",
-              "RelativeToolTip": "Reservation\\Views\\Reservation\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-05T05:32:43.488Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ReservationController.cs",
-              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Controllers\\ReservationController.cs",
-              "RelativeDocumentMoniker": "Reservation\\Controllers\\ReservationController.cs",
-              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Controllers\\ReservationController.cs",
-              "RelativeToolTip": "Reservation\\Controllers\\ReservationController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T05:32:25.749Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 21,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Reservation\\Controllers\\HomeController.cs",
@@ -196,19 +411,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 17,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Reservation\\Views\\_ViewImports.cshtml",
               "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\_ViewImports.cshtml",
               "RelativeToolTip": "Reservation\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-05T06:18:16.045Z"
+              "WhenOpened": "2026-01-05T06:18:16.045Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 18,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Program.cs",
               "RelativeDocumentMoniker": "Reservation\\Program.cs",
@@ -220,7 +436,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 23,
               "Title": "20260105055332_InitialMigration.cs",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Migrations\\20260105055332_InitialMigration.cs",
               "RelativeDocumentMoniker": "Reservation\\Migrations\\20260105055332_InitialMigration.cs",
@@ -232,7 +448,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 28,
               "Title": "20260105055429_InitialMigration.cs",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Migrations\\20260105055429_InitialMigration.cs",
               "RelativeDocumentMoniker": "Reservation\\Migrations\\20260105055429_InitialMigration.cs",
@@ -244,19 +460,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ReservationVm.cs",
-              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ViewModel\\ReservationVm.cs",
-              "RelativeDocumentMoniker": "Reservation\\ViewModel\\ReservationVm.cs",
-              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\ViewModel\\ReservationVm.cs",
-              "RelativeToolTip": "Reservation\\ViewModel\\ReservationVm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T05:59:18.418Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 24,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Context\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Reservation\\Context\\AppDbContext.cs",
@@ -268,19 +472,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Common\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "Reservation\\Models\\Common\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Models\\Common\\BaseEntity.cs",
-              "RelativeToolTip": "Reservation\\Models\\Common\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T05:43:54.78Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 25,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\appsettings.json",
               "RelativeDocumentMoniker": "Reservation\\appsettings.json",
@@ -292,7 +484,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 27,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Reservation\\Views\\Home\\Index.cshtml",
@@ -304,7 +496,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 26,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\student\\Desktop\\carrrrr\\Reservation\\Reservation\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Reservation\\Views\\Shared\\_Layout.cshtml",
